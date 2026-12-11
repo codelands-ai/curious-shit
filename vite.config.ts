@@ -54,7 +54,7 @@ function pageMeta(): Plugin {
       return [
         meta({ name: "description", content: SITE_DESCRIPTION }),
         meta({ name: "theme-color", content: "#121110" }),
-        link({ rel: "icon", href: "/favicon.svg", type: "image/svg+xml" }),
+        link({ rel: "icon", href: "/favicon.png", type: "image/png" }),
         link({ rel: "apple-touch-icon", href: "/apple-touch-icon.png" }),
         ...(notFound ? [] : [link({ rel: "canonical", href: `${SITE_URL}${path}` })]),
         meta({ property: "og:site_name", content: SITE_NAME }),

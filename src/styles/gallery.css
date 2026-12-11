@@ -70,6 +70,18 @@
   color: var(--text-primary);
 }
 
+/* The logo as drawn, 40px tall. */
+.wordmark__logo {
+  display: block;
+  flex: none;
+}
+
+.wordmark__logo img {
+  display: block;
+  height: calc(var(--space-8) + var(--space-2));
+  width: auto;
+}
+
 /* Below 768px the wordmark hides and the input fills the space up to auth_control. */
 @media (max-width: 767px) {
   .strip {
@@ -79,6 +91,9 @@
 
 @media (min-width: 768px) {
   .wordmark {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
     position: static;
     width: auto;
     height: auto;

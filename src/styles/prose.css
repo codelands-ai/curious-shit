@@ -5,7 +5,9 @@
 }
 
 .wordmark--link {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
   color: var(--text-primary);
   text-decoration: none;
 }
