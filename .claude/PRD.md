@@ -78,7 +78,7 @@ The page has six sections, top to bottom, fed by two data records. Only Must-Hav
 
 | Field | Description | Constraints |
 | --- | --- | --- |
-| `site_name` | Wordmark | "Curious Shit". Small caps, text only for v1. |
+| `site_name` | Wordmark | "Curious Shit", shown as the logo image (alt "Curious Shit"). |
 | `search_input` | Free-text query box | Up to 100 characters. Results update about 150 ms after typing stops. Placeholder in the museum-placard voice, e.g. "Search every word on every wall", 40 characters max. |
 | `result_status` | Count shown while a search is active | Format: "N exhibits". Hidden when the box is empty. |
 | `clear_control` | Resets the feed | Icon button with an accessible label. |

@@ -45,6 +45,7 @@ The site is **dark only**. There is no light mode; the hallway is always after h
 - No pure black (`#000`) or pure white (`#FFF`) anywhere except inside shadows.
 - No second accent. If something needs emphasis and brass is already used nearby, use `--text-primary` instead.
 - Emoji keep their native colors. They are the wink.
+- The logo (`src/images/logo-curious-shit.webp`, resized by `scripts/logo.ts`) is the one other exception to the palette, used as drawn: 40px tall in the header, hidden below 768px. Its poop mascot, cropped, is the tab and touch icon.
 
 ---
 
@@ -122,7 +123,7 @@ Base 16px, ratio 1.25 (major third). Sizes are rounded to whole pixels and set i
 
 | Component | Value |
 | --- | --- |
-| Search bar strip | 64px tall, full viewport width, input centered with `max-width: 560px`. Wordmark left-aligned at the page gutter; `auth_control` right-aligned at the page gutter. Below 768px the wordmark hides and the input fills the space between gutter and `auth_control`. |
+| Search bar strip | 64px tall, full viewport width, input centered with `max-width: 560px`. Wordmark (the logo image) left-aligned at the page gutter; `auth_control` right-aligned at the page gutter. Below 768px the wordmark hides and the input fills the space between gutter and `auth_control`. |
 | Search input | 40px tall, padding `0 16px`, 1px `--rule` border. |
 | Placard panel | A `--plinth` strip with a 1px `--rule` top border, attached to the top of the poster and the same width. Title left, reaction bar right, vertically centered; below 768px the bar drops under the title. It enters with the poster (same fade and rise). Panel and poster read as one exhibit; the wall between exhibits is the divider. |
 | Topic chips | Filter row under the top bar: 32px tall, padding `0 12px`, 8px apart, 1px `--rule` border, `--radius-fixture` (square on purpose; round is for reaction pills), `--fs-small` 500 `--text-secondary`, count in `--text-faint`. Active: `--plinth` background, `--brass-dim` border, `--text-primary`. Hover: `--text-primary`, `--text-faint` border. 44px touch target from invisible padding. Row padding `16px` above, page gutter at the sides; wraps on phones. |

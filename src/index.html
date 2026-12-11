@@ -16,7 +16,12 @@
   </head>
   <body>
     <header class="strip">
-      <h1 class="wordmark">Curious Shit</h1>
+      <h1 class="wordmark">
+        <picture class="wordmark__logo">
+          <source type="image/avif" srcset="./images/logo-248.avif 1x, ./images/logo-372.avif 2x" />
+          <img src="./images/logo-248.webp" srcset="./images/logo-248.webp 1x, ./images/logo-372.webp 2x" alt="Curious Shit" width="124" height="40" />
+        </picture>
+      </h1>
       <form id="search" class="search" role="search" action="/" autocomplete="off">
         <input
           id="search-input"
